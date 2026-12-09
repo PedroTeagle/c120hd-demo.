@@ -182,7 +182,7 @@ button {
   color: var(--grey-dark);
   text-decoration: underline;
   text-decoration-color: var(--red);
-  text-decoration-thickness: 4px;
+  text-decoration-thickness: .14em;  /* scales with the heading: 4px mobile, 5px desktop, 6px large */
   text-underline-offset: 0;          /* top of the line sits on the baseline */
   text-decoration-skip-ink: none;   /* one unbroken line; descenders run over it */
 }
@@ -2561,7 +2561,7 @@ button {
   line-height: var(--lh-heading);
   text-decoration: underline;
   text-decoration-color: var(--grey-dark);
-  text-decoration-thickness: 4px;
+  text-decoration-thickness: .14em;  /* scales with the heading: 4px mobile, 5px desktop, 6px large */
   text-underline-offset: 0;          /* top of the line sits on the baseline */
   text-decoration-skip-ink: none;   /* one unbroken line; descenders run over it */
 }
