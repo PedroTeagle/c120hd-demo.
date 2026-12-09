@@ -145,10 +145,10 @@ const DRAG_PX_PER_FRAME = 70;   // drag distance for one 45° step
     item.className = 'feature-list__item';
     item.dataset.id = f.id;
     item.innerHTML = `
-      <button class="feature-list__head" type="button" aria-expanded="false" aria-controls="feature-${f.id}">
+      <h3 class="acc-heading"><button class="feature-list__head" type="button" aria-expanded="false" aria-controls="feature-${f.id}">
         <span class="feature-list__icon" aria-hidden="true"></span>
         <span class="feature-list__title">${f.title}</span>
-      </button>
+      </button></h3>
       <div class="feature-list__panel" id="feature-${f.id}" role="region"><div><p>${f.body}</p></div></div>`;
     item.querySelector('button').addEventListener('click', () => toggle(f.id));
     featureList.appendChild(item);
