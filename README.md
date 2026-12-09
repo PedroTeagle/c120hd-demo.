@@ -1,5 +1,3 @@
-# c120hd-demo.
-
 TEAGLE C120-HD PRODUCT PAGE: DEMO PROTOTYPE
 ============================================
 
@@ -18,7 +16,10 @@ css/styles.css   All styling. Contents list at the top, then design tokens
                  and one light grey (#f5f5f5). Type: five styles (H1, H2, H3,
                  body, button), each one token; small text matches the
                  button size. Add .h--plain to a heading to drop the
-                 underline, .h--light for regular weight.
+                 underline, .h--light for regular weight. Heading tags
+                 match the style names: every H1-style heading is an <h1>,
+                 H2 an <h2>, H3 an <h3> (the accordion buttons sit inside
+                 <h3> tags). The footer headings are the live site's.
                  Each block's responsive rules sit directly under it.
 js/main.js       Interactions, one self-contained module per feature
                  (contents list at the top).
