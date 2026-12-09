@@ -183,7 +183,8 @@ button {
   text-decoration: underline;
   text-decoration-color: var(--red);
   text-decoration-thickness: 4px;
-  text-underline-offset: 6px;
+  text-underline-offset: 0;          /* top of the line sits on the baseline */
+  text-decoration-skip-ink: none;   /* one unbroken line; descenders run over it */
 }
 
 .h-center {
@@ -2561,7 +2562,8 @@ button {
   text-decoration: underline;
   text-decoration-color: var(--grey-dark);
   text-decoration-thickness: 4px;
-  text-underline-offset: 6px;
+  text-underline-offset: 0;          /* top of the line sits on the baseline */
+  text-decoration-skip-ink: none;   /* one unbroken line; descenders run over it */
 }
 
 .cta p {
